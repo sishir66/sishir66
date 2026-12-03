@@ -1,9 +1,9 @@
 ## Hi there 👋
 
-Sishir Adhikari | CS + Stats | University of Chicago '29  
-sadhikari66@uchicago.edu
+Sishir Adhikari | CS + Math | University of Chicago '29  
+Sishiradhikari66@outlook.com (personal) · sadhikari66@uchicago.edu (school)
 
-I'm Sishir Adhikari and an aspiring Computer Science and Statistics double major. Aside from my academic and professional interests, I enjoy weight lifting, playing clash royale, cooking, and listening to podcasts.
+I'm Sishir Adhikari and an aspiring Computer Science and Mathematics student. Aside from my academic and professional interests, I enjoy chess, soccer, weight lifting, playing clash royale, and cooking.
 
 ## Projects
 
